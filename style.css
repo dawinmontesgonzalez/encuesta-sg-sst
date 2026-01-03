@@ -1,0 +1,188 @@
+body {
+  
+  /* background: #eef1f0; */  /* ← quita esta o coméntala */
+  background: linear-gradient(135deg, #74b9ff, #a29bfe);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+  text-align: center;
+}
+
+.gf-form-container {
+  background: white;
+  width: 90%;
+  max-width: 700px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  padding: 40px;
+  border: 3px solid #0b8a47;  /* borde verde elegante */
+}
+
+.gf-title {
+  font-size: 24px;
+  color: #202124;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.gf-description {
+  font-size: 15px;
+  color: #5f6368;
+  margin-bottom: 35px;
+  line-height: 1.5;
+}
+
+.gf-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* ← centra cada pregunta */
+}
+
+/* Centrar absolutamente todas las preguntas y respuestas */
+.gf-question {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto 25px auto;
+    text-align: center;      /* ← CENTRA EL TEXTO DE LA PREGUNTA */
+}
+
+.gf-label {
+  font-weight: 600;
+  color: #3c4043;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.gf-input {
+    width: 60%;              /* ← más estrecho para que se vea centrado */
+    margin: 0 auto;          /* ← centra el input o select */
+    display: block;          /* ← hace que se pueda centrar */
+    padding: 10px;
+    border: 1px solid #dadce0;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.gf-input:focus {
+  outline: none;
+  border-color: #4285f4;
+  box-shadow: 0 0 4px rgba(66,133,244,0.4);
+}
+
+.gf-submit {
+    margin-top: 20px;
+}
+
+.gf-submit button {
+  background: #1a73e8;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.gf-submit button:hover {
+  background: #1669c1;
+}
+
+
+/* CONTENEDOR DE CADA PREGUNTA (TARJETA) */
+.gf-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    margin: 25px auto;
+    width: 90%;
+    max-width: 700px;
+    text-align: center; /* centra el texto y los inputs */
+    border: 3px solid #0b8a47;  /* borde verde en todo el cuadro */
+
+
+}
+
+/* Etiqueta de pregunta */
+.gf-label {
+    font-weight: 600;
+    font-size: 16px;
+    color: #3c4043;
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* Input y select centrados */
+.gf-input {
+    width: 60%;
+    display: block;
+    margin: 0 auto;
+    padding: 12px;
+    border: 1px solid #dadce0;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.gf-input:focus {
+    outline: none;
+    border-color: #4285f4;
+    box-shadow: 0 0 5px rgba(66,133,244,0.3);
+}
+
+/* Fecha / Hora centrados */
+.gf-input-date,
+.gf-input-time {
+    width: 40%;
+    display: block;
+    margin: 0 auto;
+    padding: 10px;
+    border: 1px solid #dadce0;
+    border-radius: 5px;
+}
+
+
+
+/* Fondo general de la página */
+body {
+    background: #f1f3f4;  /* Puedes cambiar este color por cualquiera de las opciones */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Tus cuadros de preguntas */
+.question-card {
+    background: #ffffff;
+    padding: 20px;
+    margin: 20px auto;
+    width: 70%;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.question-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo-clinica {
+    width: 180px;        /* tamaño perfecto */
+    height: auto;        /* mantiene proporción */
+    display: block;
+    margin: 10px auto 20px;  /* centrado + espacio abajo */
+}
+
+
+

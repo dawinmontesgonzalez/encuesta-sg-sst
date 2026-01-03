@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Encuesta SG-SST</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="gf-form-container">
+
+        
+        <img src="logo.png" class="logo-clinica" alt="Logo Clínica Santa María">
+
+
+    
+
+
+        <h1 class="gf-title">ENCUESTA DE PERFIL SOCIODEMOGRÁFICO Y MORBILIDAD SENTIDA<br>
+            CLÍNICA SANTA MARÍA SAS</h1>
+
+        <p class="gf-description">
+            Esta encuesta se realiza con el fin de conocer el perfil sociodemográfico de cada trabajador,
+            como requerimiento al Sistema de Gestión de Seguridad y Salud en el Trabajo. Los datos consignados
+            son estrictamente confidenciales y se usan para programas de Bienestar Social y Seguridad en el Trabajo.
+            (Decreto 1072 de 2015, Art. 2.2.4.6.20)
+            <br><br>
+            <strong>¡GRACIAS POR SU COLABORACION!</strong>
+        </p>
+
+        <form class="gf-form" action="guardar.php" method="POST">
+
+            <!-- aquí van todas tus preguntas -->
+
+            <!-- 1 -->
+            <div class="gf-card">
+                <label for="pregunta1" class="gf-label">1. NUMERO DE CEDULA </label>
+
+                <input id="pregunta1" name="pregunta1" class="gf-input" type="text"
+                    placeholder="Escribe tu número de cédula" required>
+            </div>
+
+
+
+
+            <!-- 2 -->
+            <div class="gf-card">
+                <label for="pregunta2" class="gf-label">
+                    2. NOMBRES Y APELLIDOS COMPLETOS 
+                </label>
+
+                <input id="pregunta2" name="pregunta2" class="gf-input" type="text"
+                    placeholder="Escribe tus nombres y apellidos" required>
+            </div>
+
+
+
+            <!-- 3 -->
+            <div class="gf-card">
+                <label for="pregunta3" class="gf-label">
+                    3. FECHA DE DILIGENCIAMIENTO
+                </label>
+
+                <input id="pregunta3" name="pregunta3" class="gf-input" type="date"
+                    title="Seleccione la fecha de diligenciamiento" required>
+            </div>
+
+
+
+            <!-- 4 -->
+            <div class="gf-card">
+                <label for="pregunta4" class="gf-label">
+                    4. CORREO ELECTRONICO
+                </label>
+
+                <input id="pregunta4" name="pregunta4" class="gf-input" type="email" placeholder="correo@ejemplo.com"
+                    required>
+            </div>
+
+
+            <!-- 5 -->
+            <div class="gf-card">
+                <label for="pregunta5" class="gf-label">
+                    5. NUMERO DE TELEFONO FIJO O CELULAR 
+                </label>
+
+                <input id="pregunta5" name="pregunta5" class="gf-input" type="tel"
+                    placeholder="Ingresa tu número de contacto" required>
+            </div>
+
+
+            <!-- 6 -->
+            <div class="gf-card">
+                <label for="pregunta6" class="gf-label">
+                    6. DIRECCION ACTUAL DE RESIDENCIA
+                </label>
+
+                <input id="pregunta6" name="pregunta6" class="gf-input" type="text"
+                    placeholder="Escribe tu dirección completa" required>
+            </div>
+
+
+            <!-- 7 -->
+            <div class="gf-card">
+                <label for="pregunta7" class="gf-label">
+                    7. LUGAR DE RESIDENCIA 
+                </label>
+
+                <input id="pregunta7" name="pregunta7" class="gf-input" type="text"
+                    placeholder="Ciudad o municipio donde resides" required>
+            </div>
+
+
+            <!-- 8 -->
+            <div class="gf-card">
+                <label for="pregunta8" class="gf-label">
+                    8. ÁREA DE LA EMPRESA A LA QUE PERTENECE
+                </label>
+
+                <select id="pregunta8" name="pregunta8" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="Administrativo">Administrativo</option>
+                    <option value="Asistencial">Asistencial</option>
+                    <option value="Operativa">Operativa</option>
+                    <option value="Ninguna">No pertenezco a ninguna de esas áreas</option>
+                </select>
+            </div>
+
+
+
+
+            <div class="gf-card">
+                <label for="pregunta9" class="gf-label">
+                    9. TIPO DE CONTRATACION
+                </label>
+
+                <select id="pregunta9" name="pregunta9" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="Termino fijo inferior a un año">Contrato a término fijo inferior a un año</option>
+                    <option value="Termino fijo a un año">Contrato a término fijo a un año</option>
+                    <option value="Contrato de aprendizaje">Contrato de Aprendizaje</option>
+                    <option value="Prestación de servicios">Prestación de Servicios</option>
+                    <option value="Otro">Otro</option>
+                </select>
+            </div>
+
+            <div class="gf-card">
+                <label for="pregunta10" class="gf-label">10. ANTIGÜEDAD EN LA EMPRESA</label>
+
+                <select id="pregunta10" name="pregunta10" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="Menos de 1 año">Menos de 1 año</option>
+                    <option value="De 1 a 5 años">De 1 a 5 años</option>
+                    <option value="De 5 a 10 años">De 5 a 10 años</option>
+                    <option value="De 10 a 15 años">De 10 a 15 años</option>
+                    <option value="Más de 15 años">Más de 15 años</option>
+                </select>
+            </div>
+
+
+            <div class="gf-card">
+                <label for="pregunta11" class="gf-label">11. ANTIGÜEDAD EN EL CARGO ACTUAL</label>
+
+                <select id="pregunta11" name="pregunta11" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="Menos de 1 año">Menos de 1 año</option>
+                    <option value="De 1 a 5 años">De 1 a 5 años</option>
+                    <option value="De 5 a 10 años">De 5 a 10 años</option>
+                    <option value="De 10 a 15 años">De 10 a 15 años</option>
+                    <option value="Más de 15 años">Más de 15 años</option>
+                </select>
+            </div>
+
+
+            <div class="gf-card">
+                <label for="pregunta12" class="gf-label">12. ESTADO CIVIL</label>
+
+                <select id="pregunta12" name="pregunta12" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="Soltero">Soltero</option>
+                    <option value="Casado">Casado</option>
+                    <option value="Unión Libre">Unión Libre</option>
+                    <option value="Separado">Separado</option>
+                    <option value="Viudo(a)">Viudo (a)</option>
+                </select>
+            </div>
+
+
+            <div class="gf-card">
+                <label for="pregunta13" class="gf-label">13. SU EDAD ESTÁ?</label>
+
+                <select id="pregunta13" name="pregunta13" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="18-27">Entre 18 y 27 años</option>
+                    <option value="28-37">Entre 28 y 37 años</option>
+                    <option value="38-47">Entre 38 y 47 años</option>
+                    <option value="48+">Mayor de 48 años o más</option>
+                </select>
+            </div>
+
+
+            <div class="gf-card">
+                <label for="pregunta14" class="gf-label">14. SU NIVEL DE ESCOLARIDAD ES?</label>
+
+                <select id="pregunta14" name="pregunta14" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="Bachiller">Bachiller</option>
+                    <option value="Tecnico/Tecnologo">Técnico / Tecnólogo</option>
+                    <option value="Universitario">Universitario</option>
+                    <option value="Especialista">Especialista</option>
+                    <option value="Magister">Magister</option>
+                    <option value="Doctorado">Doctorado</option>
+                </select>
+            </div>
+
+
+            <div class="gf-card">
+                <label for="pregunta15" class="gf-label">
+                    15. INDIQUE EL NIVEL DE ESCOLARIDAD DEL NÚCLEO FAMILIAR
+                </label>
+
+                <select id="pregunta15" name="pregunta15" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="Prescolar">Prescolar</option>
+                    <option value="Primaria">Primaria</option>
+                    <option value="Bachiller">Bachiller</option>
+                    <option value="Tecnico/Tecnologo">Técnico / Tecnólogo</option>
+                    <option value="Universitario">Universitario</option>
+                    <option value="Especialista">Especialista</option>
+                    <option value="Magister">Magister</option>
+                    <option value="Doctorado">Doctorado</option>
+                    <option value="No Aplica">No Aplica</option>
+                </select>
+            </div>
+
+
+            <!-- PREGUNTA 16 -->
+            <div class="gf-card">
+                <label for="pregunta16" class="gf-label">
+                    16. EDAD DEL NUCLEO FAMILIAR CONYUGUE
+                </label>
+
+                <select id="pregunta16" name="pregunta15" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="18-27">18 - 27 años</option>
+                    <option value="28-37">28 - 37 años</option>
+                    <option value="38-47">38 - 47 años</option>
+                    <option value="48-mas">48 años o más</option>
+                    <option value="No tengo esposo(a)">No tengo esposo(a)</option>
+                </select>
+            </div>
+
+            <!-- 16.1 CÓNYUGE -->
+            <div class="gf-card">
+                <label for="conyuge" class="gf-label">
+                    16_1 EDAD DEL HIJO 1
+                </label>
+                <select id="conyuge" name="conyuge" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="18-27">Menor de 18 años</option>
+                    <option value="28-37">18 - 27 años</option>
+                    <option value="38-47">28 - 37 años</option>
+                    <option value="48-mas">38 - 47 años</option>
+                    <option value="no-tengo-hijo">No tengo hijo</option>
+                </select>
+            </div>
+
+            <!-- 16.2 HIJO 2 -->
+            <div class="gf-card">
+                <label for="hijo1" class="gf-label">16_2 EDAD DEL HIJO 2 </label>
+                <select id="hijo1" name="hijo1" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="menor-18">Menor de 18 años</option>
+                    <option value="18-27">18 - 27 años</option>
+                    <option value="28-37">28 - 37 años</option>
+                    <option value="38-47">38 - 47 años</option>
+                    <option value="48-mas">48 años o más</option>
+                    <option value="no-tengo-hijo">No tengo hijo</option>
+                </select>
+            </div>
+
+            <!-- 16.3 HIJO 3 -->
+            <div class="gf-card">
+                <label for="hijo2" class="gf-label">16_3 EDAD DEL HIJO 3</label>
+                <select id="hijo2" name="hijo2" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="menor-18">Menor de 18 años</option>
+                    <option value="18-27">18 - 27 años</option>
+                    <option value="28-37">28 - 37 años</option>
+                    <option value="38-47">38 - 47 años</option>
+                    <option value="48-mas">48 años o más</option>
+                    <option value="no-tengo-hijo">No tengo hijo</option>
+                </select>
+            </div>
+
+            <!-- 16.4 HIJO 4 -->
+            <div class="gf-card">
+                <label for="hijo3" class="gf-label">16_4 EDAD DEL HIJO 4</label>
+                <select id="hijo3" name="hijo3" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="menor-18">Menor de 18 años</option>
+                    <option value="18-27">18 - 27 años</option>
+                    <option value="28-37">28 - 37 años</option>
+                    <option value="38-47">38 - 47 años</option>
+                    <option value="48-mas">48 años o más</option>
+                    <option value="no-tengo-hijo">No tengo hijo</option>
+                </select>
+            </div>
+
+
+
+            <!-- 16.5 OPCIÓN GENERAL -->
+            <div class="gf-card">
+                <label for="noAplicaNucleo" class="gf-label">16_5 OPCION GENERAL</label>
+                <select id="noAplicaNucleo" name="noAplicaNucleo" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="sin-hijos">No tengo hijos</option>
+                    <option value="sin-conyuge">No tengo esposo(a)</option>
+                </select>
+            </div>
+
+            <div class="gf-card">
+                <label for="estudiosActuales" class="gf-label">
+                    17. ACTUALMENTE USTED ESTA CURSANDO ALGUN ESTUDIO ACADEMICO, ¿CUAL?
+                </label>
+
+                <select id="estudiosActuales" name="estudiosActuales" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="Cursos cortos / Virtuales">CURSOS CORTOS / VIRTUALES</option>
+                    <option value="Carrera técnica / tecnológica">CARRERA TÉCNICA / TECNOLÓGICA</option>
+                    <option value="Diplomado">DIPLOMADO</option>
+                    <option value="Carrera pregrado">CARRERA PREGRADO</option>
+                    <option value="Postgrados">POSTGRADOS</option>
+                    <option value="Ninguno">NINGUNO</option>
+                </select>
+            </div>
+
+
+            <div class="gf-card">
+                <label for="personasCargo" class="gf-label">
+                    18. NUMERO DE PERSONA A CARGO
+                </label>
+
+                <select id="personasCargo" name="personasCargo" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="1">1 persona</option>
+                    <option value="2-3">2 a 3 personas</option>
+                    <option value="4-5">4 a 5 personas</option>
+                    <option value="Más de 5">Más de 5 personas</option>
+                    <option value="Más de 10">Más de 10 personas</option>
+                    <option value="Ninguno">Ninguno</option>
+                </select>
+            </div>
+
+
+            <div class="gf-card">
+                <label for="tenenciaVivienda" class="gf-label">
+                    19. TENENCIA DE VIVIENDA 
+                </label>
+
+                <select id="tenenciaVivienda" name="tenenciaVivienda" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="Propia">Propia</option>
+                    <option value="Arrendada">Arrendada</option>
+                    <option value="Familiar">Familiar</option>
+                    <option value="Compartida">Compartida con otra(s) familia(s)</option>
+                </select>
+            </div>
+
+
+            <div class="gf-card">
+                <label for="pregunta20" class="gf-label">
+                    20. SU VIVIENDA FUE ADQUIRIDA A TRAVES DE
+                </label>
+
+                <select id="pregunta20" name="pregunta20" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="Subsidio">SUBSIDIO</option>
+                    <option value="Fondo Nacional del Ahorro">FONDO NACIONAL DEL AHORRO</option>
+                    <option value="Crédito Bancario">CREDITO BANCARIO</option>
+                    <option value="Herencia">HERENCIA</option>
+                    <option value="No tengo vivienda">NO TENGO VIVIENDA</option>
+                    <option value="Ahorros propios">AHORROS PROPIOS</option>
+                </select>
+            </div>
+
+
+            <div class="gf-card">
+                <label for="pregunta21" class="gf-label">
+                    21. SI USTED PAGA ARRIENDO, ¿EN QUE RANGO ESTA HOY EN DIA EL VALOR DEL ARRIENDO?
+                </label>
+
+                <select id="pregunta21" name="pregunta21" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="Menos de 400.000">Menos de 400.000</option>
+                    <option value="400.000 a 699.000">Entre $400.000 a $699.000</option>
+                    <option value="700.000 a 999.000">Entre $700.000 a $999.000</option>
+                    <option value="Más de 1.000.000">Más de $1.000.000</option>
+                    <option value="No pago arriendo">No pago arriendo</option>
+                </select>
+            </div>
+
+
+            <div class="gf-card">
+                <label for="pregunta22" class="gf-label">
+                    22. ¿CUALES SON SUS INGRESOS PROMEDIO?
+                </label>
+
+                <select id="pregunta22" name="pregunta22" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="SMLV">Mínimo legal (S.M.L.V.)</option>
+                    <option value="1 a 3 SML">Entre 1 a 3 S.M.L</option>
+                    <option value="4 a 5 SML">Entre 4 a 5 S.M.L.</option>
+                    <option value="5 a 6 SML">Entre 5 y 6 S.M.L</option>
+                    <option value="Mas de 7 SML">Más de 7 S.M.L</option>
+                </select>
+            </div>
+
+
+            <div class="gf-card">
+                <label for="pregunta23" class="gf-label">
+                    23. SI USTED O MIEMBROS DE SU FAMILIA QUE CONTRIBUYEN A LOS GASTOS DEL HOGAR DEJAN DE RECIBIR
+                    INGRESOS EN ESTE MOMENTO, ¿PARA CUANTO TIEMPO LE ALCANZARAN LOS AHORROS QUE POSEE PARA MANTENER EL
+                    MISMO NIVEL DE VIDA?
+                </label>
+
+                <select id="pregunta23" name="pregunta23" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="Menos de un mes">Menos de un mes</option>
+                    <option value="1 a 3 meses">Entre uno y menos de tres meses</option>
+                    <option value="3 a 6 meses">Entre tres y menos de seis meses</option>
+                    <option value="6 meses a 1 año">Entre seis meses y un año</option>
+                    <option value="Más de un año">Más de un año</option>
+                    <option value="No tengo ahorros">No tengo ahorros</option>
+                </select>
+            </div>
+
+
+            <div class="gf-card">
+                <label for="pregunta24" class="gf-label">
+                    24. ¿EN ESTOS MOMENTOS POSEE ALGUN TIPO DE CREDITO FINANCIERO, SEA FORMAL O INFORMAL?
+                </label>
+
+                <select id="pregunta24" name="pregunta24" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="SI">Sí</option>
+                    <option value="NO">No</option>
+                </select>
+            </div>
+
+
+            <div class="gf-card">
+                <label for="pregunta25" class="gf-label">25. PRACTICA ALGUN TIPO DE DEPORTE O ACTIVIDAD FISICA</label>
+                <select id="pregunta25" name="pregunta25" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option>SI</option>
+                    <option>NO</option>
+                </select>
+            </div>
+
+
+            <div class="gf-card">
+                <label for="pregunta26" class="gf-label">26. CON QUE FRECUENCIA PRACTICA DEPORTE</label>
+                <select id="pregunta26" name="pregunta26" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option>DIARIAMENTE</option>
+                    <option>SEMANALMENTE</option>
+                    <option>MENSUALMENTE</option>
+                    <option>ESPORADICAMENTE</option>
+                    <option>NUNCA</option>
+                </select>
+            </div>
+
+
+            <div class="gf-card">
+                <label for="pregunta27" class="gf-label">27. QUE ACTIVIDAD DEPORTIVA LE GUSTARIA PRACTICAR</label>
+                <input id="pregunta27" name="pregunta27" class="gf-input" type="text"
+                    placeholder="QUE ACTIVIDAD LE GUSTARIA PRACTICAR" required>
+            </div>
+
+
+            <div class="gf-card">
+                <label for="pregunta28" class="gf-label">28. A QUÉ TIPO DE RELIGIÓN PERTENECE?</label>
+                <select id="pregunta28" name="pregunta28" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option>Católica</option>
+                    <option>Cristiana (Evangélica)</option>
+                    <option>Testigo de Jehová</option>
+                    <option>Adventista</option>
+                    <option>No pertenece a ninguna Religión</option>
+                    <option>Mormón</option>
+                </select>
+            </div>
+
+
+            <div class="gf-card">
+                <label for="pregunta29" class="gf-label">29. ¿A QUÉ EMPRESA PROMOTORA DE SALUD (EPS) SE ENCUENTRA
+                    AFILIADO?</label>
+                <select id="pregunta29" name="pregunta29" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option>NUEVA EPS</option>
+                    <option>SALUD TOTAL</option>
+                    <option>SANITAS</option>
+                    <option>EPS - SURA</option>
+                    <option>MUTUAL SER</option>
+                    <option>COOSALUD</option>
+                    <option>CAJACOPI</option>
+                    <option>FAMILIAR DE COLOMBIA</option>
+                    <option>OTRA</option>
+                </select>
+            </div>
+
+
+            <div class="gf-card">
+                <label for="pregunta30" class="gf-label">30. ¿A QUÉ ADMINISTRADORA DE FONDO DE PENSIONES (AFP) SE
+                    ENCUENTRA AFILIADO?</label>
+                <select id="pregunta30" name="pregunta30" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option>COLPENSIONES</option>
+                    <option>PORVENIR</option>
+                    <option>COLFONDOS</option>
+                    <option>PROTECCIÓN</option>
+                </select>
+            </div>
+
+
+            <div class="gf-card">
+                <label for="pregunta31" class="gf-label">31. USTED ACUDE AL MÉDICO POR:</label>
+                <select id="pregunta31" name="pregunta31" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option>CONTROL</option>
+                    <option>PREVENCIÓN</option>
+                    <option>CUANDO SE SIENTE ENFERMO</option>
+                </select>
+            </div>
+
+
+            <div class="gf-card">
+                <label for="pregunta32" class="gf-label">
+                    32. ¿LE HAN DIAGNOSTICADO ALGUNA ENFERMEDAD CRONICA EN LOS ULTIMOS 5 AÑOS?
+                    SI LA RESPUESTA ES POSITIVA, INDIQUE CUAL. SI NO PADECE, ESCRIBE NO
+                </label>
+
+                <input id="pregunta32" name="pregunta32" class="gf-input" type="text"
+                    placeholder="Escriba la enfermedad o NO" required>
+            </div>
+
+
+
+            <div class="gf-card">
+                <label for="pregunta33" class="gf-label">
+                    33. ¿HA INFORMADO USTED A TALENTO HUMANO ALGUNA ALTERACION A SU ESTADO DE SALUD?
+                </label>
+
+                <select id="pregunta33" name="pregunta33" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="SI">SI</option>
+                    <option value="NO">NO</option>
+                </select>
+            </div>
+
+
+            <div class="gf-card">
+                <label for="pregunta34" class="gf-label">
+                    34. ¿ASISTE A CONTROLES MEDICOS POR ALGUNA ENFERMEDAD DIAGNOSTICADA?
+                </label>
+
+                <select id="pregunta34" name="pregunta34" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="SI">SI</option>
+                    <option value="NO">NO</option>
+                    <option value="NO_TENGO_ENFERMEDADES_DIAGNOSTICADAS">NO TENGO ENFERMEDADES DIAGNOSTICADAS</option>
+                </select>
+            </div>
+
+
+            <<div class="gf-card">
+                <label for="pregunta35" class="gf-label">
+                    35. ¿HA PARTICIPADO EN ACTIVIDADES DE SALUD REALIZADAS POR LA INSTITUCION?
+                </label>
+
+                <select id="pregunta35" name="pregunta35" class="gf-input" required>
+                    <option value="">Seleccione…</option>
+                    <option value="Tamizaje de presión arterial / Glucometrías / Otoscopia">
+                        Tamizaje de presión arterial / Glucometrías / Otoscopia
+                    </option>
+                    <option value="Jornadas de salud oral y/o visual">
+                        Jornadas de salud oral y/o visual
+                    </option>
+                    <option value="Exámenes periódicos">
+                        Exámenes periódicos
+                    </option>
+                    <option value="Spa / Masajes de relajación / Pausas activas">
+                        Spa / Masajes de relajación / Pausas activas
+                    </option>
+                </select>
+    </div>
+
+
+
+
+
+    <div class="gf-card">
+        <label for="pregunta36" class="gf-label">
+            36. ¿CUAL DE LAS SIGUIETES MOLESTIAS HA SENTIDO CON FRECUENCIA EN LOS ULTIMOS SEIS (6)
+            MESES?
+        </label>
+
+        <select id="pregunta36" name="pregunta36" class="gf-input" required>
+            <option value="">Seleccione…</option>
+            <option value="Dolor de cabeza">Dolor de cabeza</option>
+            <option value="Dolor de cuello, espalda y cintura">Dolor de cuello, espalda y cintura
+            </option>
+            <option value="Dolores musculares">Dolores musculares</option>
+            <option value="Dificultad para realizar algún movimiento">Dificultad para realizar algún movimiento
+            </option>
+            <option value="Tos frecuente">Tos frecuente</option>
+            <option value="Dificultad respiratoria">Dificultad respiratoria</option>
+            <option value="Gastritis o úlceras">Gastritis o úlceras</option>
+            <option value="Alteraciones del funcionamiento digestivo">Alteraciones del funcionamiento digestivo
+
+            </option>
+            <option value="Alteraciones del sueño (insomnio o somnolencia)">
+                Alteraciones del sueño (insomnio o somnolencia)
+            </option>
+            <option value="Mal genio">Mal genio</option>
+            <option value="Cansancio mental">Cansancio mental</option>
+            <option value="Dolor en el pecho">Dolor en el pecho</option>
+            <option value="Cambios visuales">Cambios visuales</option>
+            <option value="Disconfort visual o fatiga visual">
+                Disconfort visual o fatiga visual
+            </option>
+            <option value="Pitos o ruidos en los oídos">
+                Pitos o ruidos en los oídos
+            </option>
+            <option value="Alteraciones en la piel">Alteraciones en la piel</option>
+            <option value="Depresión">Depresión</option>
+            <option value="Trastornos de ansiedad">Trastornos de ansiedad</option>
+            <option value="Trastornos alimenticios">Trastornos alimenticios</option>
+            <option value="Trastornos por estrés">Trastornos por estrés</option>
+            <option value="Síntomas urinarios">Síntomas urinarios</option>
+            <option value="Ninguno">Ninguno</option>
+        </select>
+    </div>
+
+
+    <div class="gf-card">
+        <label for="pregunta37" class="gf-label">
+            37. ¿CONSUME ALGUN TIPO DE BEBIDA ALCOHOLICA?
+        </label>
+
+        <select id="pregunta37" name="pregunta37" class="gf-input" required>
+            <option value="">Seleccione…</option>
+
+            <option value="SI">SI</option>
+            <option value="NO">NO</option>
+        </select>
+    </div>
+
+
+    <div class="gf-card">
+        <label for="pregunta38" class="gf-label">
+            38. ¿CON QUE FRECUENCIA CONSUME USTED ALCOHOL?
+        </label>
+
+        <select id="pregunta38" name="pregunta38" class="gf-input" required>
+            <option value="">Seleccione…</option>
+            <option value="SEMANAL">SEMANAL</option>
+            <option value="QUINCENAL">QUINCENAL</option>
+            <option value="MENSUAL">MENSUAL</option>
+            <option value="OCASIONAL">OCASIONAL</option>
+            <option value="NINGUNA">Nunca</option>
+        </select>
+    </div>
+
+
+
+    <div class="gf-card">
+
+        <label for="pregunta39" class="gf-label"> 39. ¿FUMA? </label>
+
+        <select id="pregunta39" name="pregunta39" class="gf-input" required>
+            <option value="">Seleccione…</option>
+            <option value="SI">SI</option>
+            <option value="NO">NO</option>
+        </select>
+    </div>
+
+
+    <div class="gf-card">
+        <label for="pregunta40" class="gf-label">40. ¿CON QUE FRECUENCIA FUMA CIGARRILLOS ?</label>
+
+        <select id="pregunta40" name="pregunta40" class="gf-input" required>
+            <option value="">Seleccione…</option>
+            <option value="DIARIO">Diario</option>
+            <option value="SEMANAL">Semanal</option>
+            <option value="QUINCENAL">Quincenal</option>
+            <option value="MENSUAL">Mensual</option>
+            <option value="OCASIONAL">Ocasional</option>
+            <option value="NUNCA">Nunca</option>
+        </select>
+    </div>
+
+
+    <div class="gf-card">
+        <label for="pregunta41" class="gf-label">
+            41. ¿USTED ALGUNA VEZ HA CONSUMIDO DROGAS O SUSTANCIAS PSICOACTIVAS?
+        </label>
+
+        <select id="pregunta41" name="pregunta41" class="gf-input" required>
+            <option value="">Seleccione…</option>
+            <option value="SI">Sí</option>
+            <option value="NO">No</option>
+        </select>
+    </div>
+
+
+    <div class="gf-card">
+        <label for="pregunta42" class="gf-label">
+            42. ¿HA SUFRIDO ACCIDENTES DE TRABAJO O ENFERMEDADES LABORALES EN LAS EMPRESAS EN LAS  
+            QUE TRABAJO ANTERIORMENTE?
+        </label>
+
+        <select id="pregunta42" name="pregunta42" class="gf-input" required>
+            <option value="">Seleccione…</option>
+            <option value="SI">Sí</option>
+            <option value="NO">No</option>
+        </select>
+    </div>
+
+
+    <div class="gf-card">
+        <label for="pregunta43" class="gf-label">
+            43. SI EN LAS RESPUESTA ANTERIOR MARCO SI, ESPECIFIQUE CUAL ACCIDENTE DE TRABAJO Y/O
+            ENFERMEDAD LABORAL.
+        </label>
+
+        <input id="pregunta43" name="pregunta43" class="gf-input" type="text"
+            placeholder="Describa el accidente o enfermedad laboral" required>
+    </div>
+
+
+    <div class="gf-card">
+        <label for="pregunta44" class="gf-label">
+            44. ¿HA SUFRIDO ACCIDENTES DE TRABAJO O ENFERMEDADES LABORALES DURANTE EL TIEMPO QUE HA  
+            LABORADO EN LA CLINICA SANTA MARIA S.A.S.?
+        </label>
+
+        <select id="pregunta44" name="pregunta44" class="gf-input" required>
+            <option value="">Seleccione…</option>
+            <option>SI</option>
+            <option>NO</option>
+        </select>
+    </div>
+
+
+    <div class="gf-card">
+        <label for="pregunta45" class="gf-label">
+            45. SI EN LAS RESPUESTA ANTERIOR MARCO SI, ESPECIFIQUE CUAL ACCIDENTE DE TRABAJO Y/O
+            ENFERMEDAD LABORAL.
+        </label>
+
+        <input id="pregunta45" name="pregunta45" class="gf-input" type="text"
+            placeholder="Describa el accidente o enfermedad laboral" required>
+    </div>
+
+
+
+    <div class="gf-card">
+        <label for="pregunta46" class="gf-label">
+            46. EN QUÉ ESTRATO SOCIOECONÓMICO SE ENCUENTRA UBICADA LA VIVIENDA EN LA QUE RESIDE?
+        </label>
+
+        <select id="pregunta46" name="pregunta46" class="gf-input" required>
+            <option value="">Seleccione…</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+        </select>
+    </div>
+
+
+    <div class="gf-card">
+        <label for="pregunta47" class="gf-label">
+            47. ¿CONOCE LOS RIESGOS A LOS QUE ESTÁ EXPUESTO EN SU LUGAR DE TRABAJO?
+        </label>
+
+        <select id="pregunta47" name="pregunta47" class="gf-input" required>
+            <option value="">Seleccione…</option>
+            <option>SI</option>
+            <option>NO</option>
+        </select>
+    </div>
+
+    <div class="gf-card">
+        <label for="pregunta48" class="gf-label">
+            48. ¿LE GUSTARÍA A USTED RECIBIR ORIENTACIÓN PSICOLÓGICA?
+        </label>
+
+        <select id="pregunta48" name="pregunta48" class="gf-input" required>
+            <option value="">Seleccione…</option>
+            <option value="SI">SI</option>
+            <option value="NO">NO</option>
+        </select>
+    </div>
+
+
+
+
+    <div class="gf-card">
+        <label for="pregunta49" class="gf-label">
+            49. EN SU TIEMPO LIBRE, ¿A QUÉ SE DEDICA?
+        </label>
+
+        <select id="pregunta49" name="pregunta49" class="gf-input" required>
+            <option value="">Seleccione…</option>
+            <option>Recreación y Deporte</option>
+            <option>Otro trabajo</option>
+            <option>Compartir con la Familia</option>
+            <option>Estudios</option>
+            <option>Labores domésticas</option>
+        </select>
+    </div>
+
+    <div class="gf-card">
+        <label for="pregunta50" class="gf-label">
+            50. ¿GENERO ?
+        </label>
+
+        <select id="pregunta48" name="pregunta48" class="gf-input" required>
+            <option value="">Seleccione…</option>
+            <option value="SI">Masculino</option>
+            <option value="NO">Femenino</option>
+        </select>
+    </div>
+
+
+
+
+    <div class="gf-card">
+        <label for="pregunta51" class="gf-label">
+            51. ¿DESEA HACER ALGUNA OBSERVACION O RECOMENDACION AL RESPECTO?
+        </label>
+        <input id="pregunta51" name="pregunta51" class="gf-input" type="text"
+            placeholder="Escriba su observación o recomendación" required>
+    </div>
+
+    <div class="gf-card">
+        <label for="pregunta52" class="gf-label">
+            52. CONSENTIMIENTO INFORMADO: LEY 1581 DE 2012: DE PROTECCION DE DATOS 
+            PERSONALES, ES UNA, LEY QUE COMPLEMENTA LA REGULACION VIGENTEPARA LA 
+            PROTECCION DEL DERECHO FUNDAMENTAL QUE TIENE TODAS LAS PERSONAS NATURALES A  
+            AUTORIZAR LA INFORMACION PERSONAL QUE ES ALMACENADA EN BASE DE DATOS O 
+            ARCHIVOS, ASI COMO SU POSTERIOR ACTUALIZACION Y RACTIFICACION. TENIENDO EN 
+            CUENTA LO ANTERIOR, NOS PERMITE USAR SU INFORMACIÓN PARA MEJORAR LAS
+            ACTIVIDADES DE SEGURIDAD Y SALUD EN EL TRABAJO Y DE BIENESTAR SOCIAL DE LA
+            CLINICA SANTA MARIA.
+        </label>
+        <select id="pregunta52" name="pregunta52" class="gf-input" required>
+            <option value="">Seleccione…</option>
+            <option value="SI">SI</option>
+            <option value="NO">NO</option>
+        </select>
+    </div>
+
+
+
+
+
+
+    <div class="gf-submit">
+        <button type="submit" class="btn-enviar">Enviar</button>
+    </div>
+
+
+    </form>
+    </div>
+</body>
+
+</html>
